@@ -9,4 +9,4 @@ some_package.do()
 # H1
 Here is some text
 
-[Another-page](Another-page)
+[Another page](Another-page)
